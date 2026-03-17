@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARCH-ULTRA | Global Architectural Encyclopedia</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com"></script>
+    <script src="https://cdnjs.cloudflare.com"></script>
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+
+    <style>
+        :root { --gold: #d4af37; --bg: #050505; }
+        body { background: var(--bg); color: #fff; font-family: 'Public Sans', sans-serif; overflow-x: hidden; }
+        .font-title { font-family: 'Unbounded', sans-serif; }
+        
+        /* Video Container */
+        .video-wrapper {
+            position: relative;
+            width: 100%;
+            padding-top: 56.25%; /* 16:9 Aspect Ratio */
+            background: #111;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 50px 100px -20px rgba(0,0,0,0.5);
+        }
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            filter: grayscale(30%) contrast(110%);
+        }
+
+        /* Image & Info Grid */
+        .mega-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 20px; }
+        
+        .img-block { position: relative; overflow: hidden; background: #111; border-radius: 8px; }
+        .img-block img { width: 100%; height: 100%; object-fit: cover; transition: 1s ease; opacity: 0.6; }
+        .img-block:hover img { transform: scale(1.1); opacity: 1; }
+
+        .text-reveal { 
+            position: absolute; bottom: 0; left: 0; width: 100%; 
+            padding: 30px; background: linear-gradient(transparent, rgba(0,0,0,0.9));
+            transform: translateY(100%); transition: 0.5s ease;
+        }
+        .img-block:hover .text-reveal { transform: translateY(0); }
+
+        .sticky-text { position: sticky; top: 120px; }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 4px; }
+        ::-webkit-scrollbar-thumb { background: var(--gold); }
+    </style>
+</head>
+<body>
+
+    <!-- Navigatsiya -->
+    <nav class="fixed top-0 w-full z-50 p-8 flex justify-between items-center backdrop-blur-lg border-b border-white/5">
+        <div class="font-title text-lg tracking-tighter">ARCH<span class="text-[#d4af37]">_</span>ULTRA</div>
+        <div class="flex gap-8 text-[10px] uppercase tracking-widest font-bold">
+            <a href="#vision" class="hover:text-[#d4af37]">Vision</a>
+            <a href="#gallery" class="hover:text-[#d4af37]">Encyclopedia</a>
+            <a href="#projects" class="hover:text-[#d4af37]">Archive</a>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Section -->
+    <header class="pt-40 pb-20 px-10 max-w-[1600px] mx-auto">
+        <h1 class="font-title text-6xl md:text-[8vw] leading-none mb-10 reveal">ARXITEKTURA <br>SARI YO'L.</h1>
+        <div class="grid md:grid-cols-2 gap-20">
+            <p class="text-xl text-gray-400 font-light leading-relaxed">
+                Bizning falsafamiz: Arxitektura — bu shunchaki bino emas, bu insoniyatning vaqt va fazodagi izidir. 
+                Ushbu portalda dunyodagi eng murakkab muhandislik va estetik yechimlarni jamladik.
+            </p>
+            <div class="flex flex-wrap gap-4 items-center">
+                <span class="px-6 py-2 border border-white/10 rounded-full text-xs">GLOBAL REACH</span>
+                <span class="px-6 py-2 border border-white/10 rounded-full text-xs">SUSTAINABILITY</span>
+                <span class="px-6 py-2 border border-[#d4af37] text-[#d4af37] rounded-full text-xs">2024 EDITION</span>
+            </div>
+        </div>
+    </header>
+
+    
+        
+    <!-- 3. Mega Encyclopedia Gallery (Rasmlar va Matnlar aralashmasi) -->
+    <section id="gallery" class="px-10 max-w-[1600px] mx-auto pb-40">
+        <div class="mega-grid">
+            
+            <!-- Blok 1: Katta rasm + Matn -->
+            <div class="col-span-12 lg:col-span-8 img-block h-[600px] reveal">
+                <img src="https://static.review.uz/crop/2/7/825__95_2713908289.jpg?v=1593642176" alt="">
+                <div class="text-reveal">
+                    <h3 class="font-title text-xl mb-2 italic">Urban Ecosytems</h3>
+                    <p class="text-sm text-gray-300">Shaharlarni tabiat bilan birlashtiruvchi vertikal bog'lar va aqlli sug'orish tizimlari haqida to'liq ma'lumot.</p>
+                </div>
+            </div>
+
+            <!-- Blok 2: Ma'lumot bloki -->
+            <div class="col-span-12 lg:col-span-4 p-12 bg-white text-black rounded-lg reveal">
+                <h3 class="font-title text-3xl mb-6 leading-tight">Muhandislik cho'qqisi</h3>
+                <p class="mb-6 leading-loose opacity-70">
+                    Zamonaviy arxitekturada karbon tolasidan foydalanish binolarning vaznini 40% ga kamaytirish imkonini beradi. 
+                    Bu esa osmono'par binolarning konstruksiyasida yangi davrni ochib berdi.
+                </p>
+                <div class="text-xs font-black tracking-widest border-b-2 border-black pb-2 inline-block">Batafsil o'qish</div>
+            </div>
+
+            <!-- Blok 3: Kichik Rasmlar Seriyasi -->
+            <div class="col-span-12 lg:col-span-3 img-block h-[400px] reveal">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCZ0BUAw3QGvzNCNaHJ8S3t9AbPhTV6PkP3g&s" alt="Beton detallari va teksturasi">
+                <div class="text-reveal"><p class="text-xs uppercase">Brutalism Reborn</p></div>
+            </div>
+            <div class="col-span-12 lg:col-span-3 img-block h-[400px] reveal">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkC0h6NplJQburSYc7hyW9rmar2yk0BZT63A&s" alt="Shisha va metall uyg'unligi">
+                <div class="text-reveal"><p class="text-xs uppercase">Glass Tech</p></div>
+            </div>
+            <div class="col-span-12 lg:col-span-3 img-block h-[400px] reveal">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEBRrQ7WOuHQ9Vmtuo0L4BVl27qZQIt5BVaQ&s" alt="Yoritish tizimi detallari">
+                <div class="text-reveal"><p class="text-xs uppercase">Light Design</p></div>
+            </div>
+            <div class="col-span-12 lg:col-span-3 img-block h-[400px] reveal">
+                <img src="https://www.goldenpages.uz/forum-files/images/13/org_77f09f1b8fcab267f69dc67ff94c50a8.webp" alt="Yog'ochli eko-interyer">
+                <div class="text-reveal"><p class="text-xs uppercase">Organic Wood</p></div>
+            </div>
+
+            <!-- Blok 4: Markaziy Ma'lumot -->
+            <div class="col-span-12 lg:col-span-6 py-20 flex flex-col justify-center reveal">
+                <h4 class="text-xs tracking-[0.5em] text-[#d4af37] mb-6">DATA REPORT</h4>
+                <div class="space-y-12">
+                    <div class="flex items-start gap-6">
+                        <div class="text-5xl font-thin opacity-20">01</div>
+                        <div>
+                            <h5 class="font-bold mb-2 uppercase tracking-widest">Global Urbanization</h5>
+                            <p class="text-sm text-gray-500">2050-yilga kelib insoniyatning 70% shaharlarda yashaydi. Bu arxitekturadan yangi yechimlarni talab qiladi.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-6">
+                        <div class="text-5xl font-thin opacity-20">02</div>
+                        <div>
+                            <h5 class="font-bold mb-2 uppercase tracking-widest">Smart Materials</h5>
+                            <p class="text-sm text-gray-500">O'z-o'zini tiklaydigan beton va quyosh energiyasini yutuvchi oynalar kelajak standartidir.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Blok 5: Vertikal Katta Rasm -->
+            <div class="col-span-12 lg:col-span-6 img-block h-[700px] reveal">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGAc-YUpvH1DAbO2A7qfB3cJUwUVtvJsQ-kg&s" alt="Skandinaviya arxitekturasi namunasi">
+                <div class="text-reveal">
+                    <h3 class="font-title text-2xl">Parametric Design</h3>
+                    <p class="text-sm">Matematik algoritmlar yordamida yaratilgan murakkab egri chiziqli binolar.</p>
+                </div>
+            </div>
+
+            <!-- Davomi: Ko'p rasmli galereya pastda -->
+            <div class="col-span-4 img-block h-[300px] reveal"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0PDGysFwm1A58p9QkGjn1dc9kjGj61TL3FQ&s" alt="Arxitektura namunasi 1"></div>
+            <div class="col-span-4 img-block h-[300px] reveal"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmOZ-thlDAHyCx7aP1J5PUefUEsGLx9TTDnA&s" alt="Arxitektura namunasi 2"></div>
+            <div class="col-span-4 img-block h-[300px] reveal"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb0Fcg4X5MkRof8W1IvvvttNXmIASaCE24aw&s" alt="Arxitektura namunasi 3"></div>
+            <div class="col-span-6 img-block h-[500px] reveal"><img src="https://frankfurt.apollo.olxcdn.com/v1/files/rr34b6rgdw4t3-UZ/image;s=1500x1062" alt="Arxitektura namunasi 4"></div>
+            <div class="col-span-6 img-block h-[500px] reveal"><img src="https://ccn.uz/wp-content/uploads/2021/02/zaha_hadid_1.jpg" alt="Arxitektura namunasi 5"></div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="p-20 bg-[#111] text-center border-t border-white/5">
+        <h2 class="font-title text-4xl mb-10 italic">UNBOUNDED IMAGINATION.</h2>
+        <div class="flex justify-center gap-10 opacity-30 text-[10px] tracking-widest uppercase">
+            <span>Archive 2024</span>
+            <span>LinkedIn</span>
+            <span>Instagram</span>
+            <span>Privacy Policy</span>
+        </div>
+    </footer>
+
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Skroll animatsiyalari
+        gsap.utils.toArray('.reveal').forEach(el => {
+            gsap.from(el, {
+                scrollTrigger: { trigger: el, start: "top 90%" },
+                y: 80,
+                opacity: 0,
+                duration: 1.5,
+                ease: "expo.out"
+            });
+        });
+
+        // Parallax effekti rasmlar uchun
+        gsap.utils.toArray('.img-block img').forEach(img => {
+            gsap.to(img, {
+                scrollTrigger: { trigger: img, scrub: true },
+                yPercent: -10,
+                ease: "none"
+            });
+        });
+    </script>
+</body>
+</html>
+Visual
